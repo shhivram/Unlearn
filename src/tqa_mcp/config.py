@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     transport: Literal["stdio", "http"] = "http"
     http_port: int = 8080
     log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR"] = "INFO"
-    postgres_dsn: str = "postgresql://tqa:tqa@localhost:5432/tqa"
+    postgres_dsn: str = "postgresql://tqa_app:tqa_app@localhost:5433/tqa"
     redis_url: str = "redis://localhost:6379/0"
 
 

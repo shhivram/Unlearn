@@ -5,6 +5,7 @@ requires-python = ">=3.11"
 dependencies = [
   "pydantic>=2.7",
   "pydantic-settings>=2.3",
+  "asyncpg>=0.29"
 ]
 
 [build-system]
