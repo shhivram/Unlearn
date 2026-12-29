@@ -18,7 +18,12 @@ def main():
     if settings.transport == "stdio":                            # B
         mcp.run("stdio")
     else:
-        mcp.run("streamable-http", port=settings.http_port)      # C
+        #mcp.run("streamable-http", port=settings.http_port)      # C
+        mcp.run(
+            "streamable-http",
+            port=settings.http_port,
+            stateless_http=settings.stateless_http,
+        )
 
 
 if __name__ == "__main__":                                       # D
